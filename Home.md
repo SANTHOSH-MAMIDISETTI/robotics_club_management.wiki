@@ -64,12 +64,12 @@ Stay up-to-date with the progress of key features in the Robotics Club CMS. This
 
 | **Feature**                   | **Status**    | **Description**                                                    |
 |-------------------------------|---------------|--------------------------------------------------------------------|
-| Public Dashboard              | Completed     | Displays achievements and login prompt.                            |
+| Public Dashboard              | In Progress   | Displays achievements and login prompt.                            |
 | Mentor Portal                 | In Progress   | Allows mentors to track mentees’ tasks and attendance.             |
 | Mentee Portal                 | In Progress   | Task submission and progress tracking features.                    |
 | Admin Portal                  | Planned       | Full access to manage club members and make announcements.         |
-| Resource Library              | Under Review  | Document repository for all logged-in users.                       |
-| Forum & Discussion Spaces     | Planned       | Feature for topic-specific discussions organized by project/event. |
+| Resource Library              | In Progress   | Document repository for all logged-in users.                       |
+| Staff / Faculty dashboard     | Planned       | Feature for topic-specific discussions organized by faculty        |
 
 > **Note**: Keep an eye on the Issues section for more details on specific tasks within these features.
 
